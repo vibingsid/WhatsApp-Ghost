@@ -1,0 +1,13 @@
+{
+    "speed": 5,
+    "wait_min": 35,
+    "wait_max": 60,
+    "intensity": "Safe",
+    "image_delay": 6,
+    "browser": "desktop",
+    "theme": "Dark",
+    "shield_active": true,
+    "warming_mode": true,
+    "batch_size": 50,
+    "batch_pause": 300
+}
